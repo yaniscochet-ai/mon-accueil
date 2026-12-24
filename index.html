@@ -726,7 +726,7 @@ let dirty=false;
 function render(){
   $('nav').innerHTML=LOGO+NAV.map(([k,n])=>`<button data-a="view" data-id="${k}" ${k===S.view||k==='plus'&&PLUS.some(x=>x[0]===S.view)||k==='jour'&&S.view==='sieste'||k==='salaires'&&S.view==='bilan'||k==='cahier'&&CAH.some(x=>x[0]===S.view)?'aria-current="page"':''}>${ico(k,ic)}${n}</button>`).join('')+`<button class="nh" data-o="hubert"><i>${HB()}</i>Hubert</button>`;
   const M=$('main'),y=M.scrollTop;let h;
-  if(!S.demo&&S.state==='none')h=`<div class="empty">${hooks()}<h1>Le carnet ne peut pas s'ouvrir ici</h1><p>Connectez-vous à claude.ai avec un compte qui a accès à ce carnet, puis rouvrez la page. En attendant, vous pouvez regarder à quoi il ressemble.</p><button class="go" data-a="demo">Essayer avec des exemples</button></div>`;
+  if(!S.demo&&S.state==='none')h=`<div class="empty">${hooks()}<h1>Bienvenue dans Mon accueil</h1><p>Le tableau de bord de l'assistante maternelle. Votre carnet s'ouvre avec votre compte Claude. Vous pouvez aussi visiter l'appli avec des exemples inventés.</p><div class="row"><a class="wa go" href="https://claude.ai/artifact/NBioJMhP5mxDDAcT9hZJGm">Ouvrir mon carnet</a><button data-a="demo">Essayer avec des exemples</button></div></div>`;
   else if(!S.demo&&S.state==='lost')h=`<div class="empty"><h1>La connexion au carnet est coupée</h1><p>Fermez cette page puis rouvrez-la. Ce qui était enregistré est conservé.</p></div>`;
   else if(!loaded())h=`<h1>Mon accueil</h1><p class="soft" role="status">${S.slow?"Le carnet n'est pas joignable pour le moment. Vérifiez le wifi : il s'ouvrira dès que la connexion revient.":'Ouverture du carnet…'}</p>`;
   else h=!kids().length&&['jour','cahier','mois','planning','salaires','bilan'].includes(S.view)?empty():V[S.view]();

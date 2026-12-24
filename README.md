@@ -9,7 +9,7 @@ L'appli tablette pour assistante maternelle : qui vient aujourd'hui, cahier, men
 
 ## À savoir
 
-L'appli complète tourne sur claude.ai, qui garde les données et fait répondre Hubert. Ouvert ailleurs, `index.html` ne montre que des exemples inventés.
+Le site public : https://yaniscochet-ai.github.io/mon-accueil/ (visite avec des exemples inventés). L'appli complète tourne sur claude.ai, qui garde les données et fait répondre Hubert.
 
 Ce dépôt ne contient aucune donnée d'enfant ni de parent. Ne pas y ajouter de sauvegarde de l'appli.
 
