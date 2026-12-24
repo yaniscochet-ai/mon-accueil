@@ -5,13 +5,18 @@
 L'appli tablette pour assistante maternelle : qui vient aujourd'hui, cahier, menus, sieste, salaires, documents, messages des parents, et Hubert, le compagnon IA.
 
 - `index.html` : toute l'appli, dans un seul fichier.
+- `sw.js` et `manifest.webmanifest` : l'installation sur l'écran d'accueil et l'ouverture sans connexion.
 - `logos/` : les logos LE HUB en version nounou (SVG).
 
 ## À savoir
 
-Le site public : https://yaniscochet-ai.github.io/mon-accueil/ (visite avec des exemples inventés). L'appli complète tourne sur claude.ai, qui garde les données et fait répondre Hubert.
+L'appli : https://yaniscochet-ai.github.io/mon-accueil/
 
-Ce dépôt ne contient aucune donnée d'enfant ni de parent. Ne pas y ajouter de sauvegarde de l'appli.
+Elle marche directement, sans compte. Tout ce qu'on y écrit reste sur l'appareil, dans le navigateur : rien n'est envoyé. Seules les prévisions météo et les polices viennent d'internet. Une fois ouverte, elle marche aussi sans connexion.
+
+Pensez à la sauvegarde (Plus, puis Réglages) : c'est le seul moyen de retrouver le carnet si la tablette casse.
+
+Ce dépôt est public et ne contient aucune donnée d'enfant ni de parent. Ne jamais y ajouter de sauvegarde de l'appli.
 
 ## Les logos
 
